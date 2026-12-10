@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>Carte ACCCOM</title>
+<meta name="claude:search" content="Carte de visite numérique ACCCOM, conseil commercial. Deux cartes se succèdent au choix : l’une porte un QR code pour enregistrer les coordonnées dans ses contacts, l’autre un QR code pour laisser un avis Google. Chaque carte se retourne d’un glissement du doigt entre son recto d’identité, aux couleurs prune et ambre de la marque, et son QR code. Pensée pour être installée sur l’écran d’accueil d’un téléphone et montrée à un client.">
+<meta name="description" content="Carte de visite num&eacute;rique ACCCOM : coordonn&eacute;es &agrave; enregistrer et avis Google.">
+<meta name="theme-color" content="#ece3d5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="ACCCOM">
+<meta name="format-detection" content="telephone=no">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    /* Palette relevee sur la carte imprimee et sur le logo vectoriel */
+    --prune:#5a3148;          /* fond de la carte, comme le recto */
+    --prune-fonce:#3f2233;    /* prune profond, conserve pour les textes */
+    --fond:#ece3d5;           /* ivoire : le plan sur lequel la carte se pose */
+    --prune-clair:#7d4e66;    /* 1er segment du tube */
+    --terre:#d96a4b;          /* 2e segment */
+    --ambre:#e0aa52;          /* 3e segment */
+    --creme:#efd199;          /* 4e segment, et la ligne CONSEIL COMMERCIAL */
+    --ivoire:#f8f1e6;         /* le papier sur lequel le QR est imprime */
+    --rose:#c4a3b6;           /* texte secondaire sur prune */
+    --blanc:#ffffff;
+    --encre:#5a3148;          /* une seule encre : celle des QR codes */
+    --carte:#f8f1e6;          /* l'ivoire de la carte, plus clair que le plan */
+
+    --cw: min(92vw, 560px, (100svh - 176px) * 1.5);
+
+    --flip-duration:.62s;
+    --flip-ease:cubic-bezier(.5,.12,.15,1);
+    --sans:'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+
+    --track-display:.30em;
+    --track-label:.18em;
+    --track-text:.03em;
+  }
+  @supports not (height: 100svh){
+    :root{ --cw: min(92vw, 560px, (100vh - 176px) * 1.5); }
+  }
+
+  *{ box-sizing:border-box; margin:0; padding:0; }
+
+  /* Fond : couleur pleine sur <html>, donc tout l'ecran est couvert en
+     toutes circonstances, plus un halo qui s'eteint en transparence et ne
+     peut donc creer aucun raccord visible. */
+  html{ height:100%; background-color:var(--fond); }
+  body{
+    position:fixed;
+    inset:0;
+    overflow:hidden;
+    overscroll-behavior:none;
+    background:transparent;
+    color:var(--prune);
+    font-family:var(--sans);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    touch-action:manipulation;
+    -webkit-tap-highlight-color:transparent;
+    -webkit-touch-callout:none;
+    -webkit-user-select:none;
+    user-select:none;
+    padding:
+      max(16px, env(safe-area-inset-top))
+      max(12px, env(safe-area-inset-right))
+      max(16px, env(safe-area-inset-bottom))
+      max(12px, env(safe-area-inset-left));
+  }
+  body::before{
+    content:"";
+    position:fixed;
+    inset:-25%;
+    z-index:0;
+    pointer-events:none;
+    background:radial-gradient(closest-side ellipse at 50% 42%,
+      rgba(250,245,236,.95) 0%,
+      rgba(245,238,227,.60) 38%,
+      rgba(238,230,216,.26) 66%,
+      rgba(236,227,213,0) 100%);
+  }
+
+  img{ -webkit-user-drag:none; user-select:none; pointer-events:none; }
+
+  .stage{
+    position:absolute;
+    inset:0;
+    z-index:1;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    /* On retranche l'encombrement de la barre du bas : la carte se centre
+       alors dans l'espace reellement libre, pas sur la hauteur totale. */
+    padding-bottom:calc(77px + max(18px, env(safe-area-inset-bottom) + 10px));
+  }
+
+  .deck{ position:relative; width:var(--cw); aspect-ratio:3 / 2; }
+  .deck .card-frame{
+    position:absolute;
+    inset:0;
+    width:100%;
+    opacity:0;
+    transform:scale(.94);
+    pointer-events:none;
+    transition:opacity .34s ease, transform .34s cubic-bezier(.3,.7,.3,1);
+    perspective:1800px;
+    touch-action:none;
+    cursor:grab;
+    outline:none;
+  }
+  .deck .card-frame.is-active{ opacity:1; transform:none; pointer-events:auto; }
+  .card-frame:active{ cursor:grabbing; }
+  .card-frame:focus-visible .face{ box-shadow:0 0 0 3px var(--terre); }
+
+  .card-inner{
+    position:relative;
+    width:100%;
+    height:100%;
+    transform-style:preserve-3d;
+    transform:rotateY(0deg);
+    transition:transform var(--flip-duration) var(--flip-ease);
+  }
+  .card-inner.dragging{ transition:none; }
+  .card-inner.is-flipped{ transform:rotateY(180deg); }
+
+  /* L'ombre est portee par chaque face, jamais par un filtre sur la carte :
+     sous Safari un filtre aplatit la scene 3D et les deux faces se
+     superposent. */
+  .face{
+    position:absolute;
+    inset:0;
+    border-radius:calc(var(--cw) * .045);
+    overflow:hidden;
+    backface-visibility:hidden;
+    -webkit-backface-visibility:hidden;
+    background:var(--carte);
+    color:var(--prune);
+    box-shadow:
+      0 calc(var(--cw)*.05) calc(var(--cw)*.08) rgba(90,49,72,.26),
+      inset 0 0 0 1px rgba(90,49,72,.10);
+  }
+  .face--back{ transform:rotateY(180deg); }
+
+  .face-content{
+    position:relative;
+    z-index:1;
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    gap:calc(var(--cw) * .017);
+    padding:calc(var(--cw) * .05) calc(var(--cw) * .06);
+  }
+  .face--qr .face-content{
+    gap:calc(var(--cw) * .016);
+    padding:calc(var(--cw) * .042) calc(var(--cw) * .06) calc(var(--cw) * .052);
+  }
+
+  /* ---------- Face identite ---------- */
+  .logo{
+    display:block;
+    width:66%;
+    height:auto;
+    color:var(--encre);   /* le trace du logo suit currentColor */
+  }
+  .baseline{
+    font-weight:500;
+    font-size:calc(var(--cw) * .024);
+    letter-spacing:var(--track-display);
+    text-transform:uppercase;
+    color:var(--prune);
+    text-indent:var(--track-display);   /* compense l'espace de fin */
+  }
+  .rule{
+    width:26%;
+    height:2px;
+    background:var(--ambre);
+    margin:calc(var(--cw) * .012) 0;
+  }
+  .nom{
+    font-weight:500;
+    font-size:calc(var(--cw) * .050);
+    letter-spacing:.01em;
+    line-height:1.15;
+    color:var(--encre);
+    white-space:nowrap;
+  }
+  .contact{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:baseline;
+    justify-content:center;
+    gap:0 calc(var(--cw) * .022);
+    font-weight:400;
+    font-size:calc(var(--cw) * .028);
+    letter-spacing:var(--track-text);
+    line-height:1.5;
+    color:var(--prune);
+    white-space:nowrap;
+  }
+  .contact .tel{ font-variant-numeric:tabular-nums; font-feature-settings:"tnum" 1; }
+  .contact .sep{ color:var(--ambre); }
+  .site{
+    font-weight:400;
+    font-size:calc(var(--cw) * .026);
+    letter-spacing:var(--track-text);
+    color:var(--prune);
+  }
+
+  /* ---------- Faces QR ---------- */
+  .headline{
+    font-weight:600;
+    font-size:calc(var(--cw) * .030);
+    letter-spacing:var(--track-label);
+    text-transform:uppercase;
+    color:var(--prune);
+    text-indent:var(--track-label);
+  }
+  /* Le code est genere sur son propre ivoire, avec la zone de silence de
+     4 modules prevue par la norme : il fait donc lui-meme son cartouche. */
+  .qr{
+    display:block;
+    width:calc(var(--cw) * var(--qr));
+    height:calc(var(--cw) * var(--qr));
+    border-radius:calc(var(--cw) * .018);
+  }
+  .face--vcard{ --qr:.44; }
+  .face--avis{ --qr:.40; }
+
+  .stars{
+    color:var(--terre);
+    font-size:calc(var(--cw) * .036);
+    letter-spacing:var(--track-display);
+    line-height:1;
+    text-indent:var(--track-display);
+  }
+
+  /* Le tube du logo, isole : la signature de la marque sur la face
+     coordonnees, ou le logo complet n'a pas sa place. */
+  .tube{
+    display:flex;
+    width:30%;
+    height:calc(var(--cw) * .018);
+    border-radius:999px;
+    overflow:hidden;
+  }
+  .tube i{ display:block; height:100%; }
+
+  /* ---------- Barre du bas ---------- */
+  .bottom-bar{
+    position:absolute;
+    left:0; right:0;
+    bottom:max(18px, calc(env(safe-area-inset-bottom) + 10px));
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:10px;
+    z-index:2;
+  }
+  .hint{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    font-size:clamp(11px, calc(var(--cw) * .032), 14px);
+    color:var(--prune);
+    opacity:.9;
+    transition:opacity .5s ease;
+  }
+  .hint.faded{ opacity:.45; }
+  .hint .arrows{ display:inline-block; font-size:1.2em; animation:nudge 1.9s ease-in-out infinite; }
+  @keyframes nudge{ 0%,100%{transform:translateX(0);} 50%{transform:translateX(-5px);} }
+
+  .switch{
+    display:flex;
+    gap:4px;
+    padding:4px;
+    border-radius:999px;
+    background:rgba(90,49,72,.05);
+    box-shadow:inset 0 0 0 1px rgba(217,106,75,.30);
+  }
+  .switch button{
+    -webkit-appearance:none; appearance:none; border:0; cursor:pointer;
+    font-family:var(--sans);
+    font-weight:500;
+    font-size:13px;
+    letter-spacing:.04em;
+    padding:9px 18px;
+    border-radius:999px;
+    background:transparent;
+    color:var(--prune);
+    transition:background .25s ease, color .25s ease;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .switch button[aria-pressed="true"]{
+    background:linear-gradient(135deg, var(--ambre), var(--terre));
+    color:#3f2233;
+  }
+  .switch button:focus-visible{ outline:2px solid var(--ambre); outline-offset:3px; }
+
+  /* Telephone a l'horizontale : mode presentation. */
+  @media (orientation: landscape) and (max-height: 460px){
+    :root{ --cw: min(94vw, 620px, (100svh - 104px) * 1.5); }
+    .hint{ display:none; }
+    .switch button{ font-size:12px; padding:7px 15px; }
+    .bottom-bar{ gap:0; bottom:max(12px, calc(env(safe-area-inset-bottom) + 6px)); }
+    .stage{ padding-bottom:52px; }
+  }
+  @supports not (height: 100svh){
+    @media (orientation: landscape) and (max-height: 460px){
+      :root{ --cw: min(94vw, 620px, (100vh - 104px) * 1.5); }
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    .card-inner{ transition-duration:.001s; }
+    .hint .arrows{ animation:none; }
+  }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+<defs>
+<path id="gA" d="M234 97V247H918V97ZM10 0 439 640H717L1150 0H875L504 573H653L285 0Z"/>
+<path id="gC" d="M1255 267Q1250 172 1186.0 108.0Q1122 44 997.5 12.0Q873 -20 683 -20Q538 -20 423.0 -4.5Q308 11 227.0 48.5Q146 86 103.0 151.0Q60 216 60 315Q60 414 103.0 480.5Q146 547 227.0 586.5Q308 626 423.0 643.0Q538 660 683 660Q873 660 998.0 625.5Q1123 591 1187.0 524.0Q1251 457 1256 361H996Q984 393 952.0 417.5Q920 442 856.0 456.0Q792 470 683 470Q555 470 475.0 454.5Q395 439 358.0 405.0Q321 371 321 315Q321 264 358.0 232.0Q395 200 475.0 185.0Q555 170 683 170Q792 170 855.5 183.0Q919 196 951.0 218.5Q983 241 995 267Z"/>
+<path id="gO" d="M665 -20Q447 -20 314.0 18.5Q181 57 120.5 132.5Q60 208 60 320Q60 432 120.5 507.5Q181 583 314.0 621.5Q447 660 665 660Q883 660 1016.0 621.5Q1149 583 1209.5 507.5Q1270 432 1270 320Q1270 208 1209.5 132.5Q1149 57 1016.0 18.5Q883 -20 665 -20ZM665 170Q768 170 843.0 182.5Q918 195 959.0 227.5Q1000 260 1000 320Q1000 380 959.0 412.5Q918 445 843.0 457.5Q768 470 665 470Q562 470 484.5 457.5Q407 445 363.5 412.5Q320 380 320 320Q320 260 363.5 227.5Q407 195 484.5 182.5Q562 170 665 170Z"/>
+<path id="gM" d="M864 76H714L1260 640H1510V0H1260V436L1335 405L940 0H640L244 404L320 435V0H70V640H320Z"/>
+<clipPath id="tube"><rect x="66.9332" y="40.7200" width="217.1335" height="14.5600" rx="7.2800"/></clipPath>
+<clipPath id="rightBot0"><rect x="87.7500" y="48.0000" width="371.0000" height="92.0000"/></clipPath>
+<clipPath id="leftBot0"><rect x="-282.5000" y="48.0000" width="371.0000" height="92.0000"/></clipPath>
+<clipPath id="rightBot1"><rect x="145.7500" y="48.0000" width="371.0000" height="92.0000"/></clipPath>
+<clipPath id="leftBot1"><rect x="-224.5000" y="48.0000" width="371.0000" height="92.0000"/></clipPath>
+<clipPath id="rightBot2"><rect x="203.7500" y="48.0000" width="371.0000" height="92.0000"/></clipPath>
+<clipPath id="leftBot2"><rect x="-166.5000" y="48.0000" width="371.0000" height="92.0000"/></clipPath>
+<clipPath id="right3"><rect x="261.7500" y="-20" width="371.0000" height="132"/></clipPath>
+
+<symbol id="logo-acccom" viewBox="6.875 30.5 354.125 35">
+<g fill="currentColor">
+<use href="#gA" transform="translate(8.0000 63) scale(0.046000 -0.046000)"/>
+<use href="#gM" transform="translate(290.0000 63) scale(0.046000 -0.046000)"/>
+<g transform="translate(88.5000 0) scale(0.707107 1) translate(-88.5000 0)" clip-path="url(#rightBot0)"><use href="#gC" transform="translate(58.0000 63) scale(0.046000 -0.046000)"/></g>
+<g transform="translate(0 96.0000) scale(1 -1)"><g transform="translate(88.5000 0) scale(0.707107 1) translate(-88.5000 0)" clip-path="url(#rightBot0)"><use href="#gC" transform="translate(58.0000 63) scale(0.046000 -0.046000)"/></g></g>
+<g transform="translate(146.5000 0) scale(0.707107 1) translate(-146.5000 0)" clip-path="url(#rightBot1)"><use href="#gC" transform="translate(116.0000 63) scale(0.046000 -0.046000)"/></g>
+<g transform="translate(0 96.0000) scale(1 -1)"><g transform="translate(146.5000 0) scale(0.707107 1) translate(-146.5000 0)" clip-path="url(#rightBot1)"><use href="#gC" transform="translate(116.0000 63) scale(0.046000 -0.046000)"/></g></g>
+<g transform="translate(204.5000 0) scale(0.707107 1) translate(-204.5000 0)" clip-path="url(#rightBot2)"><use href="#gC" transform="translate(174.0000 63) scale(0.046000 -0.046000)"/></g>
+<g transform="translate(0 96.0000) scale(1 -1)"><g transform="translate(204.5000 0) scale(0.707107 1) translate(-204.5000 0)" clip-path="url(#rightBot2)"><use href="#gC" transform="translate(174.0000 63) scale(0.046000 -0.046000)"/></g></g>
+<g transform="translate(262.5000 0) scale(0.707107 1) translate(-262.5000 0)" clip-path="url(#right3)"><use href="#gO" transform="translate(232.0000 63) scale(0.046000 -0.046000)"/></g>
+</g>
+<g clip-path="url(#tube)">
+<rect x="66.9332" y="40.7200" width="68.7834" height="14.5600" fill="#7D4E66"/>
+<rect x="135.7166" y="40.7200" width="58.0000" height="14.5600" fill="#D96A4B"/>
+<rect x="193.7166" y="40.7200" width="58.0000" height="14.5600" fill="#E0AA52"/>
+<rect x="251.7166" y="40.7200" width="32.3501" height="14.5600" fill="#EFD199"/>
+</g>
+<g fill="currentColor">
+<g transform="translate(88.5000 0) scale(0.707107 1) translate(-88.5000 0)" clip-path="url(#leftBot0)"><use href="#gC" transform="translate(58.0000 63) scale(0.046000 -0.046000)"/></g>
+<g transform="translate(0 96.0000) scale(1 -1)"><g transform="translate(88.5000 0) scale(0.707107 1) translate(-88.5000 0)" clip-path="url(#leftBot0)"><use href="#gC" transform="translate(58.0000 63) scale(0.046000 -0.046000)"/></g></g>
+<g transform="translate(146.5000 0) scale(0.707107 1) translate(-146.5000 0)" clip-path="url(#leftBot1)"><use href="#gC" transform="translate(116.0000 63) scale(0.046000 -0.046000)"/></g>
+<g transform="translate(0 96.0000) scale(1 -1)"><g transform="translate(146.5000 0) scale(0.707107 1) translate(-146.5000 0)" clip-path="url(#leftBot1)"><use href="#gC" transform="translate(116.0000 63) scale(0.046000 -0.046000)"/></g></g>
+<g transform="translate(204.5000 0) scale(0.707107 1) translate(-204.5000 0)" clip-path="url(#leftBot2)"><use href="#gC" transform="translate(174.0000 63) scale(0.046000 -0.046000)"/></g>
+<g transform="translate(0 96.0000) scale(1 -1)"><g transform="translate(204.5000 0) scale(0.707107 1) translate(-204.5000 0)" clip-path="url(#leftBot2)"><use href="#gC" transform="translate(174.0000 63) scale(0.046000 -0.046000)"/></g></g>
+<g transform="translate(262.5000 0) scale(0.707107 1) translate(-262.5000 0)"><use href="#gO" transform="translate(232.0000 63) scale(0.046000 -0.046000)"/></g>
+</g>
+</symbol>
+</defs>
+</svg>
+
+<div class="stage">
+  <div class="deck" id="deck">
+
+    <div class="card-frame is-active" data-carte="contacts" tabindex="0" role="button">
+      <div class="card-inner">
+        <div class="face face--front">
+          <div class="face-content">
+            <svg class="logo" viewBox="0 0 354.125 35" role="img" aria-label="ACCCOM"><use href="#logo-acccom"></use></svg>
+            <div class="baseline">Conseil commercial</div>
+            <div class="rule"></div>
+            <div class="nom">Axel Avengozar</div>
+            <div class="contact">
+              <span class="tel">06&nbsp;73&nbsp;31&nbsp;56&nbsp;05</span>
+              <span class="sep">&middot;</span>
+              <span>contact@acccom.fr</span>
+            </div>
+            <div class="site">acccom.fr</div>
+          </div>
+        </div>
+        <div class="face face--back face--qr face--vcard">
+          <div class="face-content">
+            <div class="headline">Ajouter aux contacts</div>
+            <img class="qr" src="data:image/png;base64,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" alt="QR code des coordonn&eacute;es d&rsquo;ACCCOM, &agrave; enregistrer dans vos contacts">
+            <span class="tube"><i style="background:#7d4e66;flex:32"></i><i style="background:#d96a4b;flex:27"></i><i style="background:#e0aa52;flex:27"></i><i style="background:#efd199;flex:15"></i></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card-frame" data-carte="avis" tabindex="-1" role="button" aria-hidden="true">
+      <div class="card-inner">
+        <div class="face face--front">
+          <div class="face-content">
+            <svg class="logo" viewBox="0 0 354.125 35" role="img" aria-label="ACCCOM"><use href="#logo-acccom"></use></svg>
+            <div class="baseline">Conseil commercial</div>
+            <div class="rule"></div>
+            <div class="nom">Axel Avengozar</div>
+            <div class="contact">
+              <span class="tel">06&nbsp;73&nbsp;31&nbsp;56&nbsp;05</span>
+              <span class="sep">&middot;</span>
+              <span>contact@acccom.fr</span>
+            </div>
+            <div class="site">acccom.fr</div>
+          </div>
+        </div>
+        <div class="face face--back face--qr face--avis">
+          <div class="face-content">
+            <div class="headline">Laissez un avis</div>
+            <img class="qr" src="data:image/png;base64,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5Mk5AOTJOQDkyTkA5Mk5AOTJOQDkyTkA5Mk5AOTJOQDkvfITfGEd66mj3dx5nY+84f1/UTs3P9vG7Kmnmm1j51uemd3wqdvYydc5AOTJOQDkyTkA5Mk5AOTJOQDkyTkA5Mk5AOTJOQDkyTkA5Mk5AOTJOQDkyTkA5Mk5AOTJOQDkyTkA5Mk5AOTJOQDkvfITfKvzOr/177WtY7UH+FZP/W3sfMuzHe684U6zbcBXfJ0DQJ6cA0CenANAnpwDQJ6cA0CenANAnpwDQJ6cA0CenANAnpwDQJ6cA0CenANAnpwDQJ6cA0CenANAnpwDQJ6cA0DeKz/BDaxj3eAW/895nW74P7P3Ndvh/c+auf82dpq95fvzllt8nQNAnpwDQJ6cA0CenANAnpwDQJ6cA0CenANAnpwDQJ6cA0CenANAnpwDQJ6cA0CenANAnpwDQJ6cA0CenANAnpwDQN4rPwGPsI41mOO8zm1P7bzh7KyZ2Q5nN5ydNbPzhvc/a2bnXDP3v+FOvs4BIE/OASBPzgEgT84BIE/OASBPzgEgT84BIE/OASBPzgEgT84BIE/OASBPzgEgT84BIE/OASBPzgEgT84BIE/OASDvlZ+Av9g61rbpz+u8+VlP3cZsrtn7mp2102yunWY7vP9c9+frHADy5BwA8uQcAPLkHADy5BwA8uQcAPLkHADy5BwA8uQcAPLkHADy5BwA8uQcAPLkHADy5BwA8uQcAPLkHADy5BwA8l75CW7gvM4b3KLNDt832+E61vtH/6bZDfls9r5mm3/qWU/l6xwA8uQcAPLkHADy5BwA8uQcAPLkHADy5BwA8uQcAPLkHADy5BwA8uQcAPLkHADy5BwA8uQcAPLkHADy5BwA8uQcAPJe+Qm+1TrWt/49ftds8+d1/u4Bb9t5w9lZM/ff4f3Ndjh7y7OzZnaexft8nQNAnpwDQJ6cA0CenANAnpwDQJ6cA0CenANAnpwDQJ6cA0CenANAnpwDQJ6cA0CenANAnpwDQJ6cA0CenANAnpwDQN7Hr58/8kMAwN/N1zkA5Mk5AOTJOQDkyTkA5Mk5AOTJOQDkyTkA5Mk5AOTJOQDkyTkA5Mk5AOTJOQDkyTkA5Mk5AOTJOQDkyTkA5Mk5AOTJOQDkyTkA5Mk5AOTJOQDkyTkA5Mk5AOTJOQDkyTkA5Mk5AOTJOQDkyTkA5Mk5AOTJOQDkyTkA5Mk5AOTJOQDkyTkA5Mk5AOTJOQDkyTkA5Mk5AOTJOQDkyTkA5Mk5AOTJOQDkyTkA5Mk5AOTJOQDkyTkA5Mk5AOTJOQDkyTkA5Mk5AOTJOQDkyTkA5Mk5AOTJOQDkyTkA5Mk5AOTJOQDkyTkA5Mk5AOTJOQDkyTkA5Mk5AOTJOQDkyTkA5Mk5AOTJOQDkyTkA5Mk5AOTJOQDkyTkA5Mk5AOT9B6zZKOlqNjDvAAAAAElFTkSuQmCC" alt="QR code vers la page d'avis Google ACCCOM">
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="bottom-bar">
+    <div class="hint" id="hint">
+      <span class="arrows">&#8249;&#8250;</span>
+      <span id="hintText">Glissez pour ajouter aux contacts</span>
+    </div>
+    <div class="switch" role="group" aria-label="Choix de la carte">
+      <button type="button" data-cible="contacts" aria-pressed="true">Contacts</button>
+      <button type="button" data-cible="avis" aria-pressed="false">Avis Google</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var cartes   = [].slice.call(document.querySelectorAll('#deck .card-frame'));
+  var boutons  = [].slice.call(document.querySelectorAll('.switch button'));
+  var hint     = document.getElementById('hint');
+  var hintText = document.getElementById('hintText');
+
+  var TEXTES = {
+    contacts: {
+      avant:'Glissez pour ajouter aux contacts',
+      arriere:'Glissez pour revenir à la carte',
+      labelAvant:'Carte ACCCOM, recto affiché. Glissez ou appuyez sur Entrée pour afficher le QR code des coordonnées.',
+      labelArriere:'Carte ACCCOM, QR code des coordonnées affiché. Glissez ou appuyez sur Entrée pour revenir au recto.'
+    },
+    avis: {
+      avant:'Glissez pour laisser un avis',
+      arriere:'Glissez pour revenir à la carte',
+      labelAvant:'Carte avis Google ACCCOM, recto affiché. Glissez ou appuyez sur Entrée pour afficher le QR code d’avis.',
+      labelArriere:'Carte avis Google ACCCOM, QR code affiché. Glissez ou appuyez sur Entrée pour revenir au recto.'
+    }
+  };
+
+  var actif = 0, interagi = false;
+  function clamp(v,lo,hi){ return v<lo?lo:(v>hi?hi:v); }
+
+  function majIndication(){
+    var c = cartes[actif], t = TEXTES[c.dataset.carte];
+    hintText.textContent = c.retournee ? t.arriere : t.avant;
+    c.setAttribute('aria-label', c.retournee ? t.labelArriere : t.labelAvant);
+  }
+  /* Safari peut ignorer backface-visibility des qu'un effet aplatit la
+     scene 3D : on masque donc explicitement la face qui tourne le dos. */
+  function montrer(c, verso){
+    if(c.verso === verso) return;
+    c.verso = verso;
+    c.querySelector('.face--front').style.visibility = verso ? 'hidden' : 'visible';
+    c.querySelector('.face--back').style.visibility  = verso ? 'visible' : 'hidden';
+  }
+
+  function retourner(c, v){
+    c.retournee = v;
+    var inner = c.querySelector('.card-inner');
+    inner.classList.toggle('is-flipped', v);
+    /* La bascule se fait a mi-course, quand la carte est sur la tranche. */
+    clearTimeout(c.minuteur);
+    var duree = (parseFloat(getComputedStyle(inner).transitionDuration) || 0) * 1000;
+    if(duree < 40) montrer(c, v);
+    else c.minuteur = setTimeout(function(){ montrer(c, v); }, duree / 2);
+    majIndication();
+    if(!interagi){ interagi = true; hint.classList.add('faded'); }
+  }
+  function choisir(i){
+    actif = i;
+    cartes.forEach(function(c,j){
+      var on = (j===i);
+      c.classList.toggle('is-active', on);
+      c.setAttribute('tabindex', on ? '0' : '-1');
+      if(on) c.removeAttribute('aria-hidden'); else c.setAttribute('aria-hidden','true');
+    });
+    boutons.forEach(function(b,j){ b.setAttribute('aria-pressed', j===i ? 'true' : 'false'); });
+    majIndication();
+  }
+  boutons.forEach(function(b,i){ b.addEventListener('click', function(){ choisir(i); }); });
+
+  cartes.forEach(function(carte){
+    carte.retournee = false;
+    carte.verso = null;
+    montrer(carte, false);
+    var enCours=false, dx=0, departX=0, departY=0, axe=null, facteur=1;
+
+    function debut(x,y){
+      clearTimeout(carte.minuteur);
+      enCours=true; axe=null; departX=x; departY=y; dx=0;
+      facteur = 220 / carte.getBoundingClientRect().width;
+      carte.querySelector('.card-inner').classList.add('dragging');
+    }
+    function bouge(x,y){
+      if(!enCours) return;
+      var mx=x-departX, my=y-departY;
+      if(axe===null && (Math.abs(mx)>6 || Math.abs(my)>6)) axe = Math.abs(mx)>Math.abs(my)?'x':'y';
+      if(axe!=='x') return;
+      dx=mx;
+      var a = clamp((carte.retournee?180:0) - dx*facteur, 0, 180);
+      carte.querySelector('.card-inner').style.transform = 'rotateY('+a+'deg)';
+      montrer(carte, a > 90);
+    }
+    function fin(){
+      if(!enCours) return;
+      enCours=false;
+      var inner = carte.querySelector('.card-inner');
+      inner.classList.remove('dragging');
+      inner.style.transform='';
+      if(axe!=='x'){ if(Math.abs(dx)<6) retourner(carte, !carte.retournee); axe=null; return; }
+      var a = clamp((carte.retournee?180:0) - dx*facteur, 0, 180);
+      if(Math.abs(dx)<6) retourner(carte, !carte.retournee); else retourner(carte, a>90);
+      axe=null;
+    }
+
+    if(window.PointerEvent){
+      carte.addEventListener('pointerdown', function(e){
+        if(carte.setPointerCapture) carte.setPointerCapture(e.pointerId);
+        debut(e.clientX, e.clientY);
+      });
+      carte.addEventListener('pointermove', function(e){ bouge(e.clientX, e.clientY); });
+      carte.addEventListener('pointerup', fin);
+      carte.addEventListener('pointercancel', fin);
+    } else {
+      carte.addEventListener('touchstart', function(e){ var t=e.changedTouches[0]; debut(t.clientX,t.clientY); }, {passive:true});
+      carte.addEventListener('touchmove', function(e){ var t=e.changedTouches[0]; bouge(t.clientX,t.clientY); if(axe==='x') e.preventDefault(); }, {passive:false});
+      carte.addEventListener('touchend', fin);
+      carte.addEventListener('touchcancel', fin);
+      carte.addEventListener('click', function(){ retourner(carte, !carte.retournee); });
+    }
+
+    carte.addEventListener('keydown', function(e){
+      if(e.key==='Enter' || e.key===' '){ e.preventDefault(); retourner(carte, !carte.retournee); }
+      else if(e.key==='ArrowLeft'){ e.preventDefault(); retourner(carte, true); }
+      else if(e.key==='ArrowRight'){ e.preventDefault(); retourner(carte, false); }
+    });
+  });
+
+  var dernier = 0;
+  document.addEventListener('touchend', function(e){
+    var n = Date.now();
+    if(n - dernier < 350) e.preventDefault();
+    dernier = n;
+  }, {passive:false});
+
+  choisir(0);
+})();
+</script>
+</body>
+</html>
